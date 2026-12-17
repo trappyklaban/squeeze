@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="squeeze-bg" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="52%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+    <linearGradient id="squeeze-shine" x1="256" y1="0" x2="256" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle app icon base (sibling geometry to Swoop) -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#squeeze-bg)" />
+  <rect x="26" y="26" width="460" height="460" rx="110" stroke="url(#squeeze-shine)" stroke-width="4" />
+
+  <!-- Top-left inward compression arrow -->
+  <path
+    d="M126 126L210 210"
+    stroke="#FFFFFF"
+    stroke-width="40"
+    stroke-linecap="round"
+  />
+  <path
+    d="M210 144V210H144"
+    stroke="#FFFFFF"
+    stroke-width="40"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Bottom-right inward compression arrow -->
+  <path
+    d="M386 386L302 302"
+    stroke="#FFFFFF"
+    stroke-width="40"
+    stroke-linecap="round"
+  />
+  <path
+    d="M302 368V302H368"
+    stroke="#FFFFFF"
+    stroke-width="40"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Crisp diagonal media core / compressed frame accents -->
+  <path
+    d="M358 154L306 206"
+    stroke="#FFFFFF"
+    stroke-opacity="0.55"
+    stroke-width="34"
+    stroke-linecap="round"
+  />
+  <path
+    d="M206 306L154 358"
+    stroke="#FFFFFF"
+    stroke-opacity="0.55"
+    stroke-width="34"
+    stroke-linecap="round"
+  />
+  <rect
+    x="228"
+    y="228"
+    width="56"
+    height="56"
+    rx="16"
+    fill="#FFFFFF"
+  />
+</svg>

@@ -13,6 +13,9 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/trappyklaban/squeeze/releases/latest">
+    <img src="https://img.shields.io/github/v/release/trappyklaban/squeeze?style=flat-square&color=059669&label=Download" alt="Latest Release" />
+  </a>
   <img src="https://img.shields.io/badge/100%25-Local%20%26%20Offline-059669?style=flat-square" alt="100% Local" />
   <img src="https://img.shields.io/badge/Electron-35-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
@@ -32,6 +35,17 @@
 - 🎞️ **High-Quality Video → GIF** — Generates crisp animated GIFs using ffmpeg's 2-stage palette filtergraph (`palettegen` + `paletteuse`) with configurable FPS and width.
 - 🔒 **Zero Cloud Uploads** — Everything runs locally on your machine using bundled `ffmpeg-static` and `sharp`.
 - 🌍 **Czech & English UI + Light & Dark Themes** — Switch between **CZ** / **EN** and **Light** / **Dark** anytime with one click.
+
+---
+
+## ⬇️ Download (Windows)
+
+Grab the latest ready-to-use build from **[GitHub Releases](https://github.com/trappyklaban/squeeze/releases/latest)**:
+
+- **Installer:** `Squeeze-Setup-1.0.0.exe` — standard Windows installer with Start Menu & Desktop shortcuts
+- **Portable:** `Squeeze-Portable-1.0.0.exe` — run directly without installation
+
+> No extra setup needed — `ffmpeg` and `sharp` are bundled directly inside the app.
 
 ---
 

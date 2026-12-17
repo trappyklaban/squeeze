@@ -13,6 +13,9 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/trappyklaban/squeeze/releases/latest">
+    <img src="https://img.shields.io/github/v/release/trappyklaban/squeeze?style=flat-square&color=059669&label=St%C3%A1hnout" alt="Poslední verze" />
+  </a>
   <img src="https://img.shields.io/badge/100%25-Lok%C3%A1ln%C4%9B%20%26%20Offline-059669?style=flat-square" alt="100% Lokálně" />
   <img src="https://img.shields.io/badge/Electron-35-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
@@ -32,6 +35,17 @@
 - 🎞️ **Video → GIF** — Ostré GIFy s 2-krokovou optimalizovanou paletou (`palettegen` + `paletteuse`), výběrem FPS a šířky.
 - 🔒 **Žádné nahrávání na cizí servery** — Vše běží 100% lokálně na tvém počítači nad `ffmpeg-static` a `sharp`.
 - 🌍 **Čeština & Angličtina + Světlý / Tmavý režim** — Přepnutí jedním kliknutím v horní liště.
+
+---
+
+## ⬇️ Stažení (Windows)
+
+Hotovou verzi stáhneš přímo z **[GitHub Releases](https://github.com/trappyklaban/squeeze/releases/latest)**:
+
+- **Instalátor:** `Squeeze-Setup-1.0.0.exe` — klasický instalátor pro Windows se zástupcem v nabídce Start a na ploše
+- **Portable:** `Squeeze-Portable-1.0.0.exe` — přenosná verze bez instalace
+
+> Žádné další nastavování není potřeba — `ffmpeg` i `sharp` jsou zabalené přímo uvnitř aplikace.
 
 ---
 
